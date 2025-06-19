@@ -3,3 +3,5 @@
 
 [Переход на страницу с курсом](https://github.com/SaydBro/saydbro/wiki/KyPc)
                    (кликабельно)
+
+[Мотивация](https://github.com/SaydBro/saydbro/wiki/Что-делать-если-ничего-не-получается%3F)
