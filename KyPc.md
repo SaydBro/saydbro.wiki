@@ -5,7 +5,7 @@
 
 
 
-**### Задание 1 (Часть 1)**
+# Задание 1 (Часть 1)
 
 ![image](https://github.com/user-attachments/assets/97775f41-8b49-46f9-8995-bccba898c991)
 ![image](https://github.com/user-attachments/assets/46e8a2d5-c4ef-420e-8ac9-d6a8b5d67483)
