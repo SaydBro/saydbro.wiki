@@ -34,6 +34,13 @@
 
 **Задание 5 (Всё)**
 ![image](https://github.com/user-attachments/assets/b988c1d5-0151-483a-a372-60b0939cbde0)
+
+**Задание 6 (Всё)**
 ![image](https://github.com/user-attachments/assets/b7a51e0f-d79f-4437-b3d7-a846697a29a8)
 ![image](https://github.com/user-attachments/assets/209b3ac9-5af9-4453-be92-4a86e1420614)
 
+**Задание 7 (Всё)**
+![image](https://github.com/user-attachments/assets/4cc09a62-d801-4b0e-b16d-02a256d08210)
+![image](https://github.com/user-attachments/assets/95c8229b-68f0-45c2-b100-3141d760b176)
+
+**Задание 8 (Всё)**
