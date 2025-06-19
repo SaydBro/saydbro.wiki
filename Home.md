@@ -44,3 +44,14 @@
 ![image](https://github.com/user-attachments/assets/95c8229b-68f0-45c2-b100-3141d760b176)
 
 **Задание 8 (Всё)**
+![image](https://github.com/user-attachments/assets/5fe74d81-dc34-4283-af6c-9e82323ca136)
+Команды 
+![image](https://github.com/user-attachments/assets/edf5c3b3-0b58-4263-b5f8-db11b4ea44b5)
+
+**Задание 9 (Всё)**
+![image](https://github.com/user-attachments/assets/52122bfe-efc9-4749-970a-375ec0d5a461)
+![image](https://github.com/user-attachments/assets/212bae8a-fa79-47fa-946b-ad03afec1037)
+![image](https://github.com/user-attachments/assets/7c739b23-7baf-45fe-8bea-668b3aa37603)
+
+**Задание 11 (Всё)**
+![image](https://github.com/user-attachments/assets/4ff533d2-4d0a-4e53-8ad4-59975424424c)
