@@ -1,3 +1,5 @@
-[Курс](https://github.com/SaydBro/saydbro/wiki/KyPc)
 
-(кликабельно)
+![I90sPB0](https://github.com/user-attachments/assets/c3728054-be24-49b4-9a40-026a12a0a839)
+
+[Курс](https://github.com/SaydBro/saydbro/wiki/KyPc)
+                   (кликабельно)
