@@ -5,3 +5,5 @@
                    (кликабельно)
 
 [Мотивация](https://github.com/SaydBro/saydbro/wiki/Что-делать-если-ничего-не-получается%3F)
+
+[Таблица | Пул-адресов](https://github.com/SaydBro/saydbro/wiki/Таблица-%7C-Пул‐адресов)
